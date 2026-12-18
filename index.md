@@ -1,255 +1,581 @@
 
 ---
 title: "Plex Shares, Emby Shares & Jellyfin Providers"
-description: "Find and compare Plex share providers, Emby shares, Jellyfin servers, and private media appboxes. Browse provider pricing, content libraries, server locations, and services."
+description: "Compare Plex share providers, Emby servers, Jellyfin shares, and private appboxes. Browse media libraries, pricing, server locations, and available services."
 layout: single
 permalink: /
 ---
 
 # Plex Shares, Emby Shares & Jellyfin Provider Directory
 
-Welcome to EmbyShares, an independent directory of media server providers.
+Welcome to **EmbyShares**, an independent directory of Plex shares, Emby shares, Jellyfin servers, and private media appboxes.
 
-Looking for a Plex share, Emby server, Jellyfin share, or private media appbox? This directory helps you discover and compare providers offering movies, TV shows, anime, 4K content, and more.
+Whether you're looking for a Plex share, an Emby server, a Jellyfin provider, or a private appbox, this directory helps you compare providers, media libraries, pricing, server locations, and available features.
 
-Browse providers and compare their services, including:
+Browse providers offering:
 
-- **Plex Shares and Plex Appboxes**
-- **Emby Shares and Emby Appboxes**
-- **Jellyfin Shares**
-- **Private Media Servers and Appboxes**
-- **Movies, TV Shows, Anime, and 4K Libraries**
-- **Provider Pricing and Subscription Plans**
-- **Server Locations and Global CDN Networks**
+- Plex Shares and Plex Appboxes
+- Emby Shares and Emby Appboxes
+- Jellyfin Shares and Servers
+- Private Media Appboxes
+- Movies, TV Shows, Anime, and 4K Content
+- Global CDN and Multiple Server Locations
 
-Our goal is to make it easier to find media server providers and compare the services they offer.
-
-**Provider listings are independently maintained. This website is not affiliated with any of the providers listed below.**
-
-If you are a provider and would like to be added to or removed from this directory, please submit a request through our [Provider Submission Discord](https://thelink.icu/BotOo).
+This directory is independently maintained and is not affiliated with, operated by, or endorsed by the providers listed below. Information is supplied by providers and may change. Always confirm current pricing, availability, and features directly with the provider.
 
 ---
 
-## Plex, Emby & Jellyfin Providers
+# Provider Directory
 
-### Duck Entertainment
+## 1. Duck Entertainment
 
-- **Products:** Plex Shares, Emby Shares, TV, Private Appboxes, Silo
-- **Website:** [Duck Entertainment](https://www.ducktv.ing)
-- **Content:** 7PB+ storage infrastructure, Movies, TV Shows, Anime, Kids, 4K Movies/TV, Dolby Vision, Audiobooks, Ebooks, Manga, Comics, Magazines, International Collections
-- **Silo:** All-in-one movies, TV, and books experience with individual profiles, automated content requests, and private appboxes.
-- **Discord:** [Join Discord](https://go.robo.sarl/yf4uedk)
-- **Server Location:** US, EU, Global CDN
-- **CDN:** Global server network
-- **Speed Test:** [Run Speed Test](https://go.robo.sarl/23juhwm)
-- **Prices:** Multiple plans, 50% off for new users
-- **Payment Type:** PayPal, Stripe, Credit Card, Apple Pay, Crypto, ACH, Zelle, and more
-- **Connections:** Up to 5 simultaneous streams on supported plans
-- **Activation:** Instant automated activation
-- **Requests:** Automated request bot and content imports
+**Website:** https://www.ducktv.ing
 
-### 3mbytv
+**Services:**
+- Plex Shares
+- Emby Shares
+- TV
+- Private Appboxes
+- Silo
 
-- **Products:** Emby Share-Box and Plex Share-Limited
-- **Discord:** https://discord.gg/pHwm62TQ2p
-- **Telegram:** Available
-- **Content:** 50K movies and over 5K series
-- **Server Location:** Mixed, USA/Canada
-- **CDN:** Based on location
-- **Prices:** $10, 5 connection limit. No transcoding limits
-- **Payment Type:** Stripe, Cash App
+**Content Library:**
+- 7PB+ Storage Infrastructure
+- Movies and TV Shows
+- 4K Movies and TV
+- Dolby Vision
+- Anime
+- Kids Content
+- International Collections
+- Audiobooks
+- Ebooks
+- Manga
+- Comics
+- Magazines
 
-### Celestia Media
+**Silo:**
 
-- **Products:** Emby Share, Jellyfin Shares and Emby Appbox
-- **Discord:** [Discord Link](https://thelink.icu/YM3wIW)
-- **Content:** Movies: 3,880, TV Shows: 2,057, Anime: 636, Anime Movies: 140, 4K Movies: 203, 4K TV Shows: 5, Children's TV: 139
-- **Server Location:** Canada
-- **CDN:** Yes, global
-- **Prices:** Shares starting at $5 CAD/month, multiple plans. Appbox starting at $15 CAD/month, multiple plans
-- **Payment Type:** PayPal, Stripe, Crypto
+Silo provides an all-in-one movies, TV, and books experience with individual profiles, automated content requests, and private appboxes.
 
-### SuitsPlex
+**Server Locations:** USA, EU, Global CDN
 
-- **Products:** Plex Appbox, Plex Shares, Emby Shares, Jellyfin Shares, Reseller Appbox
-- **Discord:** https://discord.gg/HrJCQCdNmk
-- **Telegram:** N/A
-- **Content:** 4K TV Shows: 550+, 4K Movies: 2,000+, Movies: 35,000+, TV Shows: 1,000+, Anime: 1,200+, Kids TV Shows: 1,200+
-- **Server Location:** EU, USA, Dubai, Singapore
-- **CDN:** Yes
-- **Prices:** $12/month, multiple plans
-- **Payment Type:** PayPal, Crypto
+**CDN:** Global server network
 
-### Atlas
+**Discord:** https://go.robo.sarl/yf4uedk
 
-- **Products:** Plex Appbox, Plex Share, Emby Share
-- **Discord:** [Discord](https://discord.gg/gWF73dZvVf)
-- **Telegram:** Available
-- **Content:** Movies: 20,000+, TV Shows: 6,500+, 4K Movies: 3,500+, Anime: 500+, Ceph storage cluster
-- **Server Location:** US
-- **CDN:** Geo-IP CDN
-- **Prices:** Starting at $7 for Emby, $10 for Plex Share, $15 for Appbox
-- **Payment Type:** PayPal, Stripe, Crypto
+**Speed Test:** https://go.robo.sarl/23juhwm
 
-### Project Valhalla
+**Pricing:** Multiple plans available. 50% off for new users.
 
-- **Products:** Plex Shares, Plex Appboxes
-- **Website:** [Project Valhalla](https://projectvalhalla.eu/)
-- **Discord:** No longer valid as of 01/2024
-- **Content:** 56K Movies, 8.5K TV Shows / Anime, Kids
-- **Server Location:** EU & US
-- **CDN:** Yes
-- **Prices:** €7/month, multiple plans available
-- **Payment Type:** PayPal
+**Payments:** PayPal, Stripe, Credit Card, Apple Pay, Crypto, ACH, Zelle, and more.
 
-### Name
-
-- **Products:** Emby
-- **Discord:** https://discord.gg/QrhgHEheUr
-- **Content:**
-  - Movies: 50K (Foreign / Bollywood) + 4K
-  - TV: 300K + 4K
-  - Anime: 50K + Movies
-- **Server Location:** EU
-- **CDN:** Yes
-- **Prices:** €7
-- **Payment Type:** PayPal
-
-### Shedflix
-
-- **Products:** Plex Share
-- **Discord:** [Discord](https://discord.gg/fdjVZrg6Nv)
-- **Telegram:** No
-- **Content:** 3.2K 4K Shows, 820 4K Movies, 32K Movies, 9.3K Shows, 807 Anime, 720 Kids Shows
-- **Server Location:** EU
-- **CDN:** Global
-- **Prices:** $15 AUD per month
-- **Payment Type:** Ko-Fi, PayPal or Credit Card
-
-### My Plex
-
-- **Products:** Plex Appbox, Plex/Emby/Jellyfin Shares, Reseller Appbox
-- **Discord:** https://discord.gg/4GeCR24mA9
-- **Telegram:** https://t.me/+kRJYinxZhP40MWVh
-- **Content:** 4K TV Shows: 550+, 4K Movies: 2K+, Movies: 35K+, TV Shows: 2K+, Kids TV Shows: 1K+, Anime: 4K+
-- **Server Location:** US & NL
-- **CDN:** Global
-- **Prices:** $13+/month, multiple plans
-- **Payment Type:** PayPal, Crypto
-
-### Diamond Media
-
-- **Products:** Plex Shares, Plex Appboxes
-- **Discord:** [Discord](https://discord.gg/DNJC47y)
-- **Content:** 73K Movies, 21K TV Shows, 4K, 4K Dolby Vision, Anime
-- **Server Location:** EU & US
-- **CDN:** Yes
-- **Prices:** $10/month, multiple plans
-- **Payment Type:** PayPal, Crypto
-
-### Quazar FR
-
-- **Products:** Emby Shares
-- **Website:** [Quazar](https://quazar.cx/)
-- **Content:** Films, Series, Anime, Documentaries, Shows (French)
-- **Server Location:** EU
-- **CDN:** Yes
-- **Prices:** €10/month, multiple plans
-- **Payment Type:** Credit Card, Crypto
-- **Connections:** 2 screens
-
-### The Boys Server
-
-- **Products:** Plex/Emby/Jellyfin Shares, Reseller Appbox
-- **Discord:** https://discord.gg/phcTGjfxsW
-- **Content:** 4K TV Shows: 550+, Kids TV Shows: 1K+, Anime: 4K+, 44,000+ Movies, 22,000+ TV Shows, 1,900+ 4K Movies
-- **Server Location:** US, Singapore, Germany
-- **CDN:** Global
-- **Prices:** $15/month, multiple plans
-- **Payment Type:** PayPal, Crypto
-
-### SpartanTV
-
-- **Products:** Appboxes, Plex Shares, TV
-- **Discord:** https://discord.gg/XyVGPvmxyk
-- **Content:** 30K Movies, 12K TV Shows / Anime, Kids, 4K
-- **Server Location:** EU
-- **CDN:** Available worldwide
-- **Prices:** $6/month
-- **Payment Type:** Crypto
-- **Connections:** 1 connection
-
-### UDI
-
-- **Products:** Plex, Emby, Jellyfin Shares, Plex/Emby Appboxes, Bare Metals, Reseller Servers
-- **Discord:** https://discord.gg/2mUgP7t9w3
-- **Content:** 3.2PB local storage, 63,000+ Movies, 20,000+ TV Shows
-- **Server Location:** Finland
-- **CDN:** No
-- **Prices:** Not listed
-- **Payment Type:** 47+ payment options
-
-### C-MEDIA
-
-- **Products:** Plex & Plex Shares
-- **Discord:** [Discord](https://discord.gg/PFc3KkyT)
-- **Content:** 70K Movies, 20K TV Shows, 4K, 4K Dolby Vision, Kids TV, Anime
-- **Server Location:** US
-- **CDN:** Yes
-- **Prices:** $15/month for 1 stream, additional streams at $5
-- **Payment Type:** PayPal, Crypto
-- **Status:** Waiting for update
-
-### Breaking Plex
-
-- **Products:** Plex Shares, Emby, Jellyfin Shares and Appboxes, TV
-- **Discord:** https://discord.gg/SgPtSQWnzB
-- **Content:** 70K Movies, 50K TV Shows / Anime, Kids, 4K Movies/TV, Bollywood
-- **Server Location:** EU, US, Middle East
-- **CDN:** Global, Dubai, Atlanta, Singapore
-- **Prices:** $12.99/month, multiple plans
-- **Payment Type:** PayPal, Crypto, Wise
-- **Connections:** 2 standard connections on TV
-
-### TCH
-
-- **Discord:** https://discord.com/invite/tchprovides
-- **Telegram:** No
-- **Content:** 72K Movies, 19K Shows, Anime, 4K, Kids TV
-- **Server Location:** Canada
-- **CDN:** Yes
-- **Prices:** $10/month
-- **Payment Type:** Crypto, PayPal, Stripe
-
-### Rogue Streamz
-
-- **Products:** Plex & Plex Appboxes and Shares
-- **Website:** Need new link!
-- **Discord:** Need new link!
-- **Content:** 24K Movies, 10K TV Shows, 4K, Anime, Kids
-- **Server Location:** US & EU
-- **CDN:** Yes
-- **Prices:** $8/month, multiple plans
-- **Payment Type:** PayPal
-
-### PlexStory Inc
-
-- **Website:** No
-- **Discord:** Need new link!
-- **Content:** 27K Movies, 10K TV Shows, 4K, Anime
-- **Server Location:** US & EU
-- **CDN:** Yes
-- **Prices:** $11/month, multiple plans
-- **Payment Type:** PayPal
+**Activation:** Automated instant activation.
 
 ---
 
-## Submit a Provider
+## 2. 3mbytv
 
-Are you a Plex, Emby, or Jellyfin provider? Want your service included in this directory?
+**Services:**
+- Emby Share
+- Emby Share-Box
+- Plex Share
 
-Submit your provider information or request an update through our [Provider Submission Discord](https://thelink.icu/BotOo).
+**Discord:** https://discord.gg/pHwm62TQ2p
+
+**Content Library:**
+- 50,000+ Movies
+- 5,000+ TV Series
+
+**Server Locations:** USA, Canada
+
+**CDN:** Location-based CDN
+
+**Pricing:** Starting at $10/month
+
+**Connections:** 5 connections
+
+**Transcoding:** No transcoding limits advertised
+
+**Payments:** Stripe, Cash App
 
 ---
 
-*EmbyShares is an independently maintained directory. Provider information, pricing, availability, and service details may change. Contact providers directly to confirm current offerings.*
+## 3. Celestia Media
+
+**Services:**
+- Emby Shares
+- Jellyfin Shares
+- Emby Appboxes
+
+**Discord:** https://thelink.icu/YM3wIW
+
+**Content Library:**
+- 3,880 Movies
+- 2,057 TV Shows
+- 636 Anime Series
+- 140 Anime Movies
+- 203 4K Movies
+- 5 4K TV Shows
+- 139 Children's TV Shows
+
+**Server Locations:** Canada
+
+**CDN:** Global CDN
+
+**Pricing:**
+- Shares from $5 CAD/month
+- Appboxes from $15 CAD/month
+
+**Payments:** PayPal, Stripe, Crypto
+
+---
+
+## 4. SuitsPlex
+
+**Services:**
+- Plex Appboxes
+- Plex Shares
+- Emby Shares
+- Jellyfin Shares
+- Reseller Appboxes
+
+**Discord:** https://discord.gg/HrJCQCdNmk
+
+**Content Library:**
+- 35,000+ Movies
+- 1,000+ TV Shows
+- 2,000+ 4K Movies
+- 550+ 4K TV Shows
+- 1,200+ Anime
+- 1,200+ Kids TV Shows
+
+**Server Locations:** EU, USA, Dubai, Singapore
+
+**CDN:** Yes
+
+**Pricing:** Starting at $12/month
+
+**Payments:** PayPal, Crypto
+
+---
+
+## 5. Atlas
+
+**Services:**
+- Plex Appboxes
+- Plex Shares
+- Emby Shares
+
+**Discord:** https://discord.gg/gWF73dZvVf
+
+**Content Library:**
+- 20,000+ Movies
+- 6,500+ TV Shows
+- 3,500+ 4K Movies
+- 500+ Anime
+
+**Server Locations:** USA
+
+**CDN:** Geo-IP CDN
+
+**Pricing:**
+- Emby: $7/month
+- Plex Share: $10/month
+- Appbox: $15/month
+
+**Payments:** PayPal, Stripe, Crypto
+
+---
+
+## 6. Project Valhalla
+
+**Website:** https://projectvalhalla.eu/
+
+**Services:**
+- Plex Shares
+- Plex Appboxes
+
+**Content Library:**
+- 56,000+ Movies
+- 8,500+ TV Shows and Anime
+- Kids Content
+
+**Server Locations:** EU, USA
+
+**CDN:** Yes
+
+**Pricing:** Starting at €7/month
+
+**Payments:** PayPal
+
+---
+
+## 7. Name
+
+**Services:**
+- Emby Shares
+
+**Discord:** https://discord.gg/QrhgHEheUr
+
+**Content Library:**
+- 50,000+ Movies
+- Foreign and Bollywood Content
+- 4K Movies
+- 300,000+ TV Episodes
+- 4K TV
+- 50,000+ Anime
+- Anime Movies
+
+**Server Locations:** EU
+
+**CDN:** Yes
+
+**Pricing:** Starting at €7/month
+
+**Payments:** PayPal
+
+---
+
+## 8. Shedflix
+
+**Services:**
+- Plex Shares
+
+**Discord:** https://discord.gg/fdjVZrg6Nv
+
+**Content Library:**
+- 32,000+ Movies
+- 9,300+ TV Shows
+- 3,200+ 4K Shows
+- 820+ 4K Movies
+- 807 Anime
+- 720 Kids Shows
+
+**Server Locations:** EU
+
+**CDN:** Global CDN
+
+**Pricing:** Starting at $15 AUD/month
+
+**Payments:** Ko-Fi, PayPal, Credit Card
+
+---
+
+## 9. My Plex
+
+**Services:**
+- Plex Appboxes
+- Plex Shares
+- Emby Shares
+- Jellyfin Shares
+- Reseller Appboxes
+
+**Discord:** https://discord.gg/4GeCR24mA9
+
+**Telegram:** https://t.me/+kRJYinxZhP40MWVh
+
+**Content Library:**
+- 35,000+ Movies
+- 2,000+ TV Shows
+- 550+ 4K TV Shows
+- 2,000+ 4K Movies
+- 1,000+ Kids Shows
+- 4,000+ Anime
+
+**Server Locations:** USA, Netherlands
+
+**CDN:** Global CDN
+
+**Pricing:** Starting at $13/month
+
+**Payments:** PayPal, Crypto
+
+---
+
+## 10. Diamond Media
+
+**Services:**
+- Plex Shares
+- Plex Appboxes
+
+**Discord:** https://discord.gg/DNJC47y
+
+**Content Library:**
+- 73,000+ Movies
+- 21,000+ TV Shows
+- 4K Content
+- 4K Dolby Vision
+- Anime
+
+**Server Locations:** EU, USA
+
+**CDN:** Yes
+
+**Pricing:** Starting at $10/month
+
+**Payments:** PayPal, Crypto
+
+---
+
+## 11. Quazar FR
+
+**Website:** https://quazar.cx/
+
+**Services:**
+- Emby Shares
+
+**Content Library:**
+- French Movies
+- French TV Series
+- Anime
+- Documentaries
+- TV Shows
+
+**Server Locations:** EU
+
+**CDN:** Yes
+
+**Pricing:** Starting at €10/month
+
+**Connections:** 2 screens
+
+**Payments:** Credit Card, Crypto
+
+---
+
+## 12. The Boys Server
+
+**Services:**
+- Plex Shares
+- Emby Shares
+- Jellyfin Shares
+- Reseller Appboxes
+
+**Discord:** https://discord.gg/phcTGjfxsW
+
+**Content Library:**
+- 44,000+ Movies
+- 22,000+ TV Shows
+- 1,900+ 4K Movies
+- 550+ 4K TV Shows
+- 4,000+ Anime
+- 1,000+ Kids TV Shows
+
+**Server Locations:** USA, Singapore, Germany
+
+**CDN:** Global CDN
+
+**Pricing:** Starting at $15/month
+
+**Payments:** PayPal, Crypto
+
+---
+
+## 13. SpartanTV
+
+**Services:**
+- Plex Appboxes
+- Plex Shares
+- TV
+
+**Discord:** https://discord.gg/XyVGPvmxyk
+
+**Content Library:**
+- 30,000+ Movies
+- 12,000+ TV Shows and Anime
+- Kids Content
+- 4K Content
+
+**Server Locations:** EU
+
+**CDN:** Worldwide
+
+**Pricing:** Starting at $6/month
+
+**Connections:** 1 connection
+
+**Payments:** Crypto
+
+---
+
+## 14. UDI
+
+**Services:**
+- Plex Shares
+- Emby Shares
+- Jellyfin Shares
+- Plex Appboxes
+- Emby Appboxes
+- Bare Metal Servers
+- Reseller Servers
+
+**Discord:** https://discord.gg/2mUgP7t9w3
+
+**Content Library:**
+- 3.2PB Local Storage
+- 63,000+ Movies
+- 20,000+ TV Shows
+
+**Server Locations:** Finland
+
+**CDN:** No
+
+**Pricing:** Contact provider
+
+**Payments:** 47+ payment options
+
+---
+
+## 15. C-MEDIA
+
+**Services:**
+- Plex
+- Plex Shares
+
+**Discord:** https://discord.gg/PFc3KkyT
+
+**Content Library:**
+- 70,000+ Movies
+- 20,000+ TV Shows
+- 4K Content
+- 4K Dolby Vision
+- Kids TV
+- Anime
+
+**Server Locations:** USA
+
+**CDN:** Yes
+
+**Pricing:**
+- $15/month for 1 stream
+- Additional streams: $5
+
+**Payments:** PayPal, Crypto
+
+---
+
+## 16. Breaking Plex
+
+**Services:**
+- Plex Shares
+- Emby Shares
+- Jellyfin Shares
+- Appboxes
+- TV
+
+**Discord:** https://discord.gg/SgPtSQWnzB
+
+**Content Library:**
+- 70,000+ Movies
+- 50,000+ TV Shows and Anime
+- Kids Content
+- 4K Content
+- Bollywood
+
+**Server Locations:** EU, USA, Middle East
+
+**CDN:** Global locations including Dubai, Atlanta, and Singapore
+
+**Pricing:** Starting at $12.99/month
+
+**Connections:** 2 standard TV connections
+
+**Payments:** PayPal, Crypto, Wise
+
+---
+
+## 17. TCH
+
+**Services:**
+- Plex Shares
+- Emby Shares
+- Jellyfin Shares
+
+**Discord:** https://discord.com/invite/tchprovides
+
+**Content Library:**
+- 72,000+ Movies
+- 19,000+ TV Shows
+- Anime
+- 4K Content
+- Kids TV
+
+**Server Locations:** Canada
+
+**CDN:** Yes
+
+**Pricing:** Starting at $10/month
+
+**Payments:** Crypto, PayPal, Stripe
+
+---
+
+## 18. Rogue Streamz
+
+**Services:**
+- Plex Shares
+- Plex Appboxes
+
+**Content Library:**
+- 24,000+ Movies
+- 10,000+ TV Shows
+- 4K Content
+- Anime
+- Kids Content
+
+**Server Locations:** USA, EU
+
+**CDN:** Yes
+
+**Pricing:** Starting at $8/month
+
+**Payments:** PayPal
+
+---
+
+## 19. PlexStory Inc
+
+**Services:**
+- Plex Shares
+
+**Content Library:**
+- 27,000+ Movies
+- 10,000+ TV Shows
+- 4K Content
+- Anime
+
+**Server Locations:** USA, EU
+
+**CDN:** Yes
+
+**Pricing:** Starting at $11/month
+
+**Payments:** PayPal
+
+---
+
+# Want to Be Listed?
+
+Are you a Plex, Emby, or Jellyfin provider?
+
+If you would like your service added to this directory, or if you need to update or remove an existing listing, submit a request through our community:
+
+[Submit a Provider Listing](https://thelink.icu/BotOo)
+
+Please include your:
+- Provider name
+- Website and Discord
+- Supported platforms
+- Content library information
+- Server locations
+- CDN information
+- Pricing and payment methods
+
+---
+
+# Disclaimer
+
+EmbyShares is an independent provider directory. We do not operate, own, or manage the services listed here and are not affiliated with Plex, Emby, Jellyfin, or the providers listed.
+
+All provider information is supplied for informational purposes. Pricing, content libraries, availability, features, and links may change without notice.
+
+Please contact providers directly to confirm their current offerings before purchasing a service.
