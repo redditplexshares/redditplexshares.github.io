@@ -38,10 +38,10 @@ If you are a provider and would like to be added to or removed from this directo
 - **Website:** [Duck Entertainment](https://www.ducktv.ing)
 - **Content:** 7PB+ storage infrastructure, Movies, TV Shows, Anime, Kids, 4K Movies/TV, Dolby Vision, Audiobooks, Ebooks, Manga, Comics, Magazines, International Collections
 - **Silo:** All-in-one movies, TV, and books experience with individual profiles, automated content requests, and private appboxes.
-- **Discord:** [Join Discord](https://go.robo.sarl/23juhwm)
+- **Discord:** [Join Discord](https://go.robo.sarl/yf4uedk)
 - **Server Location:** US, EU, Global CDN
 - **CDN:** Global server network
-- **Speed Tests:** [Test 1](https://go.robo.sarl/yf4uedk)
+- **Speed Test:** [Run Speed Test](https://go.robo.sarl/23juhwm)
 - **Prices:** Multiple plans, 50% off for new users
 - **Payment Type:** PayPal, Stripe, Credit Card, Apple Pay, Crypto, ACH, Zelle, and more
 - **Connections:** Up to 5 simultaneous streams on supported plans
