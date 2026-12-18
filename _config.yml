@@ -1,4 +1,3 @@
-
 # EmbyShares SEO Configuration
 
 title: "EmbyShares | Plex, Emby & Jellyfin Provider Directory"
@@ -6,8 +5,7 @@ name: "EmbyShares"
 
 description: "Find and compare Plex shares, Emby shares, Jellyfin servers, and private media appboxes. Browse independent provider listings, pricing, content libraries, and server locations."
 
-# IMPORTANT: Set this to your actual website domain
-url: "https://YOUR-DOMAIN.com"
+url: "https://redditplexshares.github.io"
 baseurl: ""
 
 remote_theme: "mmistakes/minimal-mistakes@4.28.1"
