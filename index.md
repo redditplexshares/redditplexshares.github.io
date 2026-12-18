@@ -1,12 +1,9 @@
-
 ---
 title: "Plex Shares, Emby Shares & Jellyfin Providers"
 description: "Compare Plex share providers, Emby servers, Jellyfin shares, and private appboxes. Browse media libraries, pricing, server locations, and available services."
 layout: single
 permalink: /
 ---
-
-# Plex Shares, Emby Shares & Jellyfin Provider Directory
 
 Welcome to **EmbyShares**, an independent directory of Plex shares, Emby shares, Jellyfin servers, and private media appboxes.
 
@@ -29,7 +26,7 @@ This directory is independently maintained and is not affiliated with, operated 
 
 ## 1. Duck Entertainment
 
-**Website:** https://www.ducktv.ing
+**Website:** <https://www.ducktv.ing>
 
 **Services:**
 - Plex Shares
@@ -60,9 +57,9 @@ Silo provides an all-in-one movies, TV, and books experience with individual pro
 
 **CDN:** Global server network
 
-**Discord:** https://go.robo.sarl/yf4uedk
+**Discord:** <https://go.robo.sarl/23juhwm>
 
-**Speed Test:** https://go.robo.sarl/23juhwm
+**Speed Test:** <https://go.robo.sarl/yf4uedk>
 
 **Pricing:** Multiple plans available. 50% off for new users.
 
@@ -79,7 +76,7 @@ Silo provides an all-in-one movies, TV, and books experience with individual pro
 - Emby Share-Box
 - Plex Share
 
-**Discord:** https://discord.gg/pHwm62TQ2p
+**Discord:** <https://discord.gg/pHwm62TQ2p>
 
 **Content Library:**
 - 50,000+ Movies
@@ -106,7 +103,7 @@ Silo provides an all-in-one movies, TV, and books experience with individual pro
 - Jellyfin Shares
 - Emby Appboxes
 
-**Discord:** https://thelink.icu/YM3wIW
+**Discord:** <https://thelink.icu/YM3wIW>
 
 **Content Library:**
 - 3,880 Movies
@@ -138,7 +135,7 @@ Silo provides an all-in-one movies, TV, and books experience with individual pro
 - Jellyfin Shares
 - Reseller Appboxes
 
-**Discord:** https://discord.gg/HrJCQCdNmk
+**Discord:** <https://discord.gg/HrJCQCdNmk>
 
 **Content Library:**
 - 35,000+ Movies
@@ -165,7 +162,7 @@ Silo provides an all-in-one movies, TV, and books experience with individual pro
 - Plex Shares
 - Emby Shares
 
-**Discord:** https://discord.gg/gWF73dZvVf
+**Discord:** <https://discord.gg/gWF73dZvVf>
 
 **Content Library:**
 - 20,000+ Movies
@@ -188,7 +185,7 @@ Silo provides an all-in-one movies, TV, and books experience with individual pro
 
 ## 6. Project Valhalla
 
-**Website:** https://projectvalhalla.eu/
+**Website:** <https://projectvalhalla.eu/>
 
 **Services:**
 - Plex Shares
@@ -214,7 +211,7 @@ Silo provides an all-in-one movies, TV, and books experience with individual pro
 **Services:**
 - Emby Shares
 
-**Discord:** https://discord.gg/QrhgHEheUr
+**Discord:** <https://discord.gg/QrhgHEheUr>
 
 **Content Library:**
 - 50,000+ Movies
@@ -240,7 +237,7 @@ Silo provides an all-in-one movies, TV, and books experience with individual pro
 **Services:**
 - Plex Shares
 
-**Discord:** https://discord.gg/fdjVZrg6Nv
+**Discord:** <https://discord.gg/fdjVZrg6Nv>
 
 **Content Library:**
 - 32,000+ Movies
@@ -269,9 +266,9 @@ Silo provides an all-in-one movies, TV, and books experience with individual pro
 - Jellyfin Shares
 - Reseller Appboxes
 
-**Discord:** https://discord.gg/4GeCR24mA9
+**Discord:** <https://discord.gg/4GeCR24mA9>
 
-**Telegram:** https://t.me/+kRJYinxZhP40MWVh
+**Telegram:** <https://t.me/+kRJYinxZhP40MWVh>
 
 **Content Library:**
 - 35,000+ Movies
@@ -297,7 +294,7 @@ Silo provides an all-in-one movies, TV, and books experience with individual pro
 - Plex Shares
 - Plex Appboxes
 
-**Discord:** https://discord.gg/DNJC47y
+**Discord:** <https://discord.gg/DNJC47y>
 
 **Content Library:**
 - 73,000+ Movies
@@ -318,7 +315,7 @@ Silo provides an all-in-one movies, TV, and books experience with individual pro
 
 ## 11. Quazar FR
 
-**Website:** https://quazar.cx/
+**Website:** <https://quazar.cx/>
 
 **Services:**
 - Emby Shares
@@ -350,7 +347,7 @@ Silo provides an all-in-one movies, TV, and books experience with individual pro
 - Jellyfin Shares
 - Reseller Appboxes
 
-**Discord:** https://discord.gg/phcTGjfxsW
+**Discord:** <https://discord.gg/phcTGjfxsW>
 
 **Content Library:**
 - 44,000+ Movies
@@ -377,7 +374,7 @@ Silo provides an all-in-one movies, TV, and books experience with individual pro
 - Plex Shares
 - TV
 
-**Discord:** https://discord.gg/XyVGPvmxyk
+**Discord:** <https://discord.gg/XyVGPvmxyk>
 
 **Content Library:**
 - 30,000+ Movies
@@ -408,7 +405,7 @@ Silo provides an all-in-one movies, TV, and books experience with individual pro
 - Bare Metal Servers
 - Reseller Servers
 
-**Discord:** https://discord.gg/2mUgP7t9w3
+**Discord:** <https://discord.gg/2mUgP7t9w3>
 
 **Content Library:**
 - 3.2PB Local Storage
@@ -431,7 +428,7 @@ Silo provides an all-in-one movies, TV, and books experience with individual pro
 - Plex
 - Plex Shares
 
-**Discord:** https://discord.gg/PFc3KkyT
+**Discord:** <https://discord.gg/PFc3KkyT>
 
 **Content Library:**
 - 70,000+ Movies
@@ -462,7 +459,7 @@ Silo provides an all-in-one movies, TV, and books experience with individual pro
 - Appboxes
 - TV
 
-**Discord:** https://discord.gg/SgPtSQWnzB
+**Discord:** <https://discord.gg/SgPtSQWnzB>
 
 **Content Library:**
 - 70,000+ Movies
@@ -490,7 +487,7 @@ Silo provides an all-in-one movies, TV, and books experience with individual pro
 - Emby Shares
 - Jellyfin Shares
 
-**Discord:** https://discord.com/invite/tchprovides
+**Discord:** <https://discord.com/invite/tchprovides>
 
 **Content Library:**
 - 72,000+ Movies
