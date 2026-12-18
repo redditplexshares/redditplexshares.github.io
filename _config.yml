@@ -1,0 +1,43 @@
+
+# EmbyShares SEO Configuration
+
+title: "EmbyShares | Plex, Emby & Jellyfin Provider Directory"
+name: "EmbyShares"
+
+description: "Find and compare Plex shares, Emby shares, Jellyfin servers, and private media appboxes. Browse independent provider listings, pricing, content libraries, and server locations."
+
+# IMPORTANT: Set this to your actual website domain
+url: "https://YOUR-DOMAIN.com"
+baseurl: ""
+
+remote_theme: "mmistakes/minimal-mistakes@4.28.1"
+
+plugins:
+  - jekyll-remote-theme
+  - jekyll-include-cache
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+minimal_mistakes_skin: "dark"
+
+# Search and navigation
+search: true
+breadcrumbs: true
+show_date: false
+show_excerpts: true
+
+# SEO
+locale: "en-US"
+timezone: "America/Chicago"
+
+# Markdown
+markdown: kramdown
+highlighter: rouge
+
+# Exclude development files
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor
