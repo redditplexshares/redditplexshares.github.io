@@ -1,25 +1,47 @@
 
-# Welcome to Reddit Plex Shares
-**Updated: December 17, 2026**
+---
+title: "Plex Shares, Emby Shares & Jellyfin Providers"
+description: "Find and compare Plex share providers, Emby shares, Jellyfin servers, and private media appboxes. Browse provider pricing, content libraries, server locations, and services."
+layout: single
+permalink: /
+---
 
-r/EmbyShares and r/PlexShares were communities where users could find and compare media server providers. The Reddit communities were banned/closed on May 19, 2022.
+# Plex Shares, Emby Shares & Jellyfin Provider Directory
 
-Below is a directory of providers offering Plex, Emby, and Jellyfin shares, appboxes, and related services.
+Welcome to EmbyShares, an independent directory of media server providers.
 
-If you are a provider and would like to be added to or removed from this list, please submit a request here: [Provider Submission Discord](https://thelink.icu/BotOo).
+Looking for a Plex share, Emby server, Jellyfin share, or private media appbox? This directory helps you discover and compare providers offering movies, TV shows, anime, 4K content, and more.
 
-## Providers (Plex, Emby, Jellyfin)
+Browse providers and compare their services, including:
 
-This website is managed by an independent individual and is not affiliated with any of the providers mentioned below.
+- **Plex Shares and Plex Appboxes**
+- **Emby Shares and Emby Appboxes**
+- **Jellyfin Shares**
+- **Private Media Servers and Appboxes**
+- **Movies, TV Shows, Anime, and 4K Libraries**
+- **Provider Pricing and Subscription Plans**
+- **Server Locations and Global CDN Networks**
+
+Our goal is to make it easier to find media server providers and compare the services they offer.
+
+**Provider listings are independently maintained. This website is not affiliated with any of the providers listed below.**
+
+If you are a provider and would like to be added to or removed from this directory, please submit a request through our [Provider Submission Discord](https://thelink.icu/BotOo).
+
+---
+
+## Plex, Emby & Jellyfin Providers
 
 ### Duck Entertainment
+
 - **Products:** Plex Shares, Emby Shares, TV, Private Appboxes, Silo
 - **Website:** [Duck Entertainment](https://www.ducktv.ing)
-- **Content:** 7PB+ storage infrastructure, Movies, TV Shows, Anime, Kids, 4K Movies/TV, Dolby Vision, Audiobooks, Ebooks, Manga, Comics, Magazines, International collections
+- **Content:** 7PB+ storage infrastructure, Movies, TV Shows, Anime, Kids, 4K Movies/TV, Dolby Vision, Audiobooks, Ebooks, Manga, Comics, Magazines, International Collections
 - **Silo:** All-in-one movies, TV, and books experience with individual profiles, automated content requests, and private appboxes.
+- **Discord:** [Join Discord](https://go.robo.sarl/23juhwm)
 - **Server Location:** US, EU, Global CDN
 - **CDN:** Global server network
-- **Speed Tests:** [Test 1](https://go.robo.sarl/yf4uedk) | [Test 2](https://go.robo.sarl/23juhwm)
+- **Speed Tests:** [Test 1](https://go.robo.sarl/yf4uedk)
 - **Prices:** Multiple plans, 50% off for new users
 - **Payment Type:** PayPal, Stripe, Credit Card, Apple Pay, Crypto, ACH, Zelle, and more
 - **Connections:** Up to 5 simultaneous streams on supported plans
@@ -27,6 +49,7 @@ This website is managed by an independent individual and is not affiliated with 
 - **Requests:** Automated request bot and content imports
 
 ### 3mbytv
+
 - **Products:** Emby Share-Box and Plex Share-Limited
 - **Discord:** https://discord.gg/pHwm62TQ2p
 - **Telegram:** Available
@@ -37,6 +60,7 @@ This website is managed by an independent individual and is not affiliated with 
 - **Payment Type:** Stripe, Cash App
 
 ### Celestia Media
+
 - **Products:** Emby Share, Jellyfin Shares and Emby Appbox
 - **Discord:** [Discord Link](https://thelink.icu/YM3wIW)
 - **Content:** Movies: 3,880, TV Shows: 2,057, Anime: 636, Anime Movies: 140, 4K Movies: 203, 4K TV Shows: 5, Children's TV: 139
@@ -46,6 +70,7 @@ This website is managed by an independent individual and is not affiliated with 
 - **Payment Type:** PayPal, Stripe, Crypto
 
 ### SuitsPlex
+
 - **Products:** Plex Appbox, Plex Shares, Emby Shares, Jellyfin Shares, Reseller Appbox
 - **Discord:** https://discord.gg/HrJCQCdNmk
 - **Telegram:** N/A
@@ -56,6 +81,7 @@ This website is managed by an independent individual and is not affiliated with 
 - **Payment Type:** PayPal, Crypto
 
 ### Atlas
+
 - **Products:** Plex Appbox, Plex Share, Emby Share
 - **Discord:** [Discord](https://discord.gg/gWF73dZvVf)
 - **Telegram:** Available
@@ -66,6 +92,7 @@ This website is managed by an independent individual and is not affiliated with 
 - **Payment Type:** PayPal, Stripe, Crypto
 
 ### Project Valhalla
+
 - **Products:** Plex Shares, Plex Appboxes
 - **Website:** [Project Valhalla](https://projectvalhalla.eu/)
 - **Discord:** No longer valid as of 01/2024
@@ -76,6 +103,7 @@ This website is managed by an independent individual and is not affiliated with 
 - **Payment Type:** PayPal
 
 ### Name
+
 - **Products:** Emby
 - **Discord:** https://discord.gg/QrhgHEheUr
 - **Content:**
@@ -88,6 +116,7 @@ This website is managed by an independent individual and is not affiliated with 
 - **Payment Type:** PayPal
 
 ### Shedflix
+
 - **Products:** Plex Share
 - **Discord:** [Discord](https://discord.gg/fdjVZrg6Nv)
 - **Telegram:** No
@@ -98,6 +127,7 @@ This website is managed by an independent individual and is not affiliated with 
 - **Payment Type:** Ko-Fi, PayPal or Credit Card
 
 ### My Plex
+
 - **Products:** Plex Appbox, Plex/Emby/Jellyfin Shares, Reseller Appbox
 - **Discord:** https://discord.gg/4GeCR24mA9
 - **Telegram:** https://t.me/+kRJYinxZhP40MWVh
@@ -108,6 +138,7 @@ This website is managed by an independent individual and is not affiliated with 
 - **Payment Type:** PayPal, Crypto
 
 ### Diamond Media
+
 - **Products:** Plex Shares, Plex Appboxes
 - **Discord:** [Discord](https://discord.gg/DNJC47y)
 - **Content:** 73K Movies, 21K TV Shows, 4K, 4K Dolby Vision, Anime
@@ -117,6 +148,7 @@ This website is managed by an independent individual and is not affiliated with 
 - **Payment Type:** PayPal, Crypto
 
 ### Quazar FR
+
 - **Products:** Emby Shares
 - **Website:** [Quazar](https://quazar.cx/)
 - **Content:** Films, Series, Anime, Documentaries, Shows (French)
@@ -127,6 +159,7 @@ This website is managed by an independent individual and is not affiliated with 
 - **Connections:** 2 screens
 
 ### The Boys Server
+
 - **Products:** Plex/Emby/Jellyfin Shares, Reseller Appbox
 - **Discord:** https://discord.gg/phcTGjfxsW
 - **Content:** 4K TV Shows: 550+, Kids TV Shows: 1K+, Anime: 4K+, 44,000+ Movies, 22,000+ TV Shows, 1,900+ 4K Movies
@@ -136,6 +169,7 @@ This website is managed by an independent individual and is not affiliated with 
 - **Payment Type:** PayPal, Crypto
 
 ### SpartanTV
+
 - **Products:** Appboxes, Plex Shares, TV
 - **Discord:** https://discord.gg/XyVGPvmxyk
 - **Content:** 30K Movies, 12K TV Shows / Anime, Kids, 4K
@@ -146,6 +180,7 @@ This website is managed by an independent individual and is not affiliated with 
 - **Connections:** 1 connection
 
 ### UDI
+
 - **Products:** Plex, Emby, Jellyfin Shares, Plex/Emby Appboxes, Bare Metals, Reseller Servers
 - **Discord:** https://discord.gg/2mUgP7t9w3
 - **Content:** 3.2PB local storage, 63,000+ Movies, 20,000+ TV Shows
@@ -155,6 +190,7 @@ This website is managed by an independent individual and is not affiliated with 
 - **Payment Type:** 47+ payment options
 
 ### C-MEDIA
+
 - **Products:** Plex & Plex Shares
 - **Discord:** [Discord](https://discord.gg/PFc3KkyT)
 - **Content:** 70K Movies, 20K TV Shows, 4K, 4K Dolby Vision, Kids TV, Anime
@@ -165,6 +201,7 @@ This website is managed by an independent individual and is not affiliated with 
 - **Status:** Waiting for update
 
 ### Breaking Plex
+
 - **Products:** Plex Shares, Emby, Jellyfin Shares and Appboxes, TV
 - **Discord:** https://discord.gg/SgPtSQWnzB
 - **Content:** 70K Movies, 50K TV Shows / Anime, Kids, 4K Movies/TV, Bollywood
@@ -175,6 +212,7 @@ This website is managed by an independent individual and is not affiliated with 
 - **Connections:** 2 standard connections on TV
 
 ### TCH
+
 - **Discord:** https://discord.com/invite/tchprovides
 - **Telegram:** No
 - **Content:** 72K Movies, 19K Shows, Anime, 4K, Kids TV
@@ -184,6 +222,7 @@ This website is managed by an independent individual and is not affiliated with 
 - **Payment Type:** Crypto, PayPal, Stripe
 
 ### Rogue Streamz
+
 - **Products:** Plex & Plex Appboxes and Shares
 - **Website:** Need new link!
 - **Discord:** Need new link!
@@ -194,6 +233,7 @@ This website is managed by an independent individual and is not affiliated with 
 - **Payment Type:** PayPal
 
 ### PlexStory Inc
+
 - **Website:** No
 - **Discord:** Need new link!
 - **Content:** 27K Movies, 10K TV Shows, 4K, Anime
@@ -204,6 +244,12 @@ This website is managed by an independent individual and is not affiliated with 
 
 ---
 
-If you are a provider and would like to be added to or removed from this list, please submit a request at [Provider Submission Discord](https://thelink.icu/BotOo).
+## Submit a Provider
 
-*This directory is independently maintained. Provider details and availability may change. Please contact providers directly to confirm current plans, pricing, and services.*
+Are you a Plex, Emby, or Jellyfin provider? Want your service included in this directory?
+
+Submit your provider information or request an update through our [Provider Submission Discord](https://thelink.icu/BotOo).
+
+---
+
+*EmbyShares is an independently maintained directory. Provider information, pricing, availability, and service details may change. Contact providers directly to confirm current offerings.*
